@@ -1,0 +1,1929 @@
+[
+  {
+    "id": "PL-0001",
+    "name": "Труба PPR 20 мм PN10",
+    "unit": "m",
+    "priceKopecks": 11000,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0002",
+    "name": "Труба PPR 20 мм PN20",
+    "unit": "m",
+    "priceKopecks": 14000,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 20
+    }
+  },
+  {
+    "id": "PL-0003",
+    "name": "Труба PPR 20 мм PN25",
+    "unit": "m",
+    "priceKopecks": 15500,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0004",
+    "name": "Труба PPR 25 мм PN10",
+    "unit": "m",
+    "priceKopecks": 13000,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0005",
+    "name": "Труба PPR 25 мм PN20",
+    "unit": "m",
+    "priceKopecks": 16000,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 20
+    }
+  },
+  {
+    "id": "PL-0006",
+    "name": "Труба PPR 25 мм PN25",
+    "unit": "m",
+    "priceKopecks": 17500,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0007",
+    "name": "Труба PPR 32 мм PN10",
+    "unit": "m",
+    "priceKopecks": 15800,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0008",
+    "name": "Труба PPR 32 мм PN20",
+    "unit": "m",
+    "priceKopecks": 18800,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 20
+    }
+  },
+  {
+    "id": "PL-0009",
+    "name": "Труба PPR 32 мм PN25",
+    "unit": "m",
+    "priceKopecks": 20300,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0010",
+    "name": "Труба PPR 40 мм PN10",
+    "unit": "m",
+    "priceKopecks": 19000,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0011",
+    "name": "Труба PPR 40 мм PN20",
+    "unit": "m",
+    "priceKopecks": 22000,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 20
+    }
+  },
+  {
+    "id": "PL-0012",
+    "name": "Труба PPR 40 мм PN25",
+    "unit": "m",
+    "priceKopecks": 23500,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0013",
+    "name": "Труба PPR 50 мм PN10",
+    "unit": "m",
+    "priceKopecks": 23000,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0014",
+    "name": "Труба PPR 50 мм PN20",
+    "unit": "m",
+    "priceKopecks": 26000,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 20
+    }
+  },
+  {
+    "id": "PL-0015",
+    "name": "Труба PPR 50 мм PN25",
+    "unit": "m",
+    "priceKopecks": 27500,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0016",
+    "name": "Труба PPR 63 мм PN10",
+    "unit": "m",
+    "priceKopecks": 28200,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 63,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0017",
+    "name": "Труба PPR 63 мм PN20",
+    "unit": "m",
+    "priceKopecks": 31200,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 63,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 20
+    }
+  },
+  {
+    "id": "PL-0018",
+    "name": "Труба PPR 63 мм PN25",
+    "unit": "m",
+    "priceKopecks": 32700,
+    "spec": {
+      "kind": "pipe_ppr",
+      "dimensions": [
+        {
+          "value": 63,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0019",
+    "name": "Труба PEX 16 мм PN10",
+    "unit": "m",
+    "priceKopecks": 15300,
+    "spec": {
+      "kind": "pipe_pex",
+      "dimensions": [
+        {
+          "value": 16,
+          "unit": "mm"
+        }
+      ],
+      "material": "pex",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0020",
+    "name": "Труба PEX 20 мм PN10",
+    "unit": "m",
+    "priceKopecks": 18500,
+    "spec": {
+      "kind": "pipe_pex",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "pex",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0021",
+    "name": "Труба PEX 25 мм PN10",
+    "unit": "m",
+    "priceKopecks": 22500,
+    "spec": {
+      "kind": "pipe_pex",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "pex",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0022",
+    "name": "Труба PEX 32 мм PN10",
+    "unit": "m",
+    "priceKopecks": 28100,
+    "spec": {
+      "kind": "pipe_pex",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "pex",
+      "pressure": 10
+    }
+  },
+  {
+    "id": "PL-0023",
+    "name": "Кран шаровой латунный 1/2\" ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 62700,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 0.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0024",
+    "name": "Кран шаровой латунный 1/2\" НР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 62800,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 0.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0025",
+    "name": "Кран шаровой латунный 1/2\" НР-НР PN40",
+    "unit": "pcs",
+    "priceKopecks": 62900,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 0.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MM"
+    }
+  },
+  {
+    "id": "PL-0026",
+    "name": "Клапан обратный латунный 1/2\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 74000,
+    "spec": {
+      "kind": "check_valve",
+      "dimensions": [
+        {
+          "value": 0.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0027",
+    "name": "Фильтр косой латунный 1/2\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 61500,
+    "spec": {
+      "kind": "mesh_filter",
+      "dimensions": [
+        {
+          "value": 0.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0028",
+    "name": "Кран шаровой латунный 3/4\" ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 75950,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 0.75,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0029",
+    "name": "Кран шаровой латунный 3/4\" НР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 76050,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 0.75,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0030",
+    "name": "Кран шаровой латунный 3/4\" НР-НР PN40",
+    "unit": "pcs",
+    "priceKopecks": 76150,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 0.75,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MM"
+    }
+  },
+  {
+    "id": "PL-0031",
+    "name": "Клапан обратный латунный 3/4\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 88500,
+    "spec": {
+      "kind": "check_valve",
+      "dimensions": [
+        {
+          "value": 0.75,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0032",
+    "name": "Фильтр косой латунный 3/4\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 73250,
+    "spec": {
+      "kind": "mesh_filter",
+      "dimensions": [
+        {
+          "value": 0.75,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0033",
+    "name": "Кран шаровой латунный 1\" ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 89200,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0034",
+    "name": "Кран шаровой латунный 1\" НР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 89300,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0035",
+    "name": "Кран шаровой латунный 1\" НР-НР PN40",
+    "unit": "pcs",
+    "priceKopecks": 89400,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MM"
+    }
+  },
+  {
+    "id": "PL-0036",
+    "name": "Клапан обратный латунный 1\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 103000,
+    "spec": {
+      "kind": "check_valve",
+      "dimensions": [
+        {
+          "value": 1,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0037",
+    "name": "Фильтр косой латунный 1\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 85000,
+    "spec": {
+      "kind": "mesh_filter",
+      "dimensions": [
+        {
+          "value": 1,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0038",
+    "name": "Кран шаровой латунный 1 1/4\" ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 102450,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1.25,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0039",
+    "name": "Кран шаровой латунный 1 1/4\" НР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 102550,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1.25,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0040",
+    "name": "Кран шаровой латунный 1 1/4\" НР-НР PN40",
+    "unit": "pcs",
+    "priceKopecks": 102650,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1.25,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MM"
+    }
+  },
+  {
+    "id": "PL-0041",
+    "name": "Клапан обратный латунный 1 1/4\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 117500,
+    "spec": {
+      "kind": "check_valve",
+      "dimensions": [
+        {
+          "value": 1.25,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0042",
+    "name": "Фильтр косой латунный 1 1/4\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 96750,
+    "spec": {
+      "kind": "mesh_filter",
+      "dimensions": [
+        {
+          "value": 1.25,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0043",
+    "name": "Кран шаровой латунный 1 1/2\" ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 115700,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0044",
+    "name": "Кран шаровой латунный 1 1/2\" НР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 115800,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0045",
+    "name": "Кран шаровой латунный 1 1/2\" НР-НР PN40",
+    "unit": "pcs",
+    "priceKopecks": 115900,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 1.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MM"
+    }
+  },
+  {
+    "id": "PL-0046",
+    "name": "Клапан обратный латунный 1 1/2\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 132000,
+    "spec": {
+      "kind": "check_valve",
+      "dimensions": [
+        {
+          "value": 1.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0047",
+    "name": "Фильтр косой латунный 1 1/2\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 108500,
+    "spec": {
+      "kind": "mesh_filter",
+      "dimensions": [
+        {
+          "value": 1.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0048",
+    "name": "Кран шаровой латунный 2\" ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 141700,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 2,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0049",
+    "name": "Кран шаровой латунный 2\" НР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 141800,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 2,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0050",
+    "name": "Кран шаровой латунный 2\" НР-НР PN40",
+    "unit": "pcs",
+    "priceKopecks": 141900,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 2,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 40,
+      "ends": "MM"
+    }
+  },
+  {
+    "id": "PL-0051",
+    "name": "Клапан обратный латунный 2\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 161000,
+    "spec": {
+      "kind": "check_valve",
+      "dimensions": [
+        {
+          "value": 2,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0052",
+    "name": "Фильтр косой латунный 2\" ВР-ВР PN16",
+    "unit": "pcs",
+    "priceKopecks": 132000,
+    "spec": {
+      "kind": "mesh_filter",
+      "dimensions": [
+        {
+          "value": 2,
+          "unit": "inch"
+        }
+      ],
+      "material": "brass",
+      "pressure": 16,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0053",
+    "name": "Угольник PPR 20 мм 45° PN25",
+    "unit": "pcs",
+    "priceKopecks": 8500,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 45,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0054",
+    "name": "Угольник PPR 20 мм 90° PN25",
+    "unit": "pcs",
+    "priceKopecks": 13000,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 90,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0055",
+    "name": "Тройник PPR 20x20x20 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 10500,
+    "spec": {
+      "kind": "tee",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        },
+        {
+          "value": 20,
+          "unit": "mm"
+        },
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0056",
+    "name": "Муфта PPR 20 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 5000,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0057",
+    "name": "Угольник PPR 25 мм 45° PN25",
+    "unit": "pcs",
+    "priceKopecks": 9500,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 45,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0058",
+    "name": "Угольник PPR 25 мм 90° PN25",
+    "unit": "pcs",
+    "priceKopecks": 14000,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 90,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0059",
+    "name": "Тройник PPR 25x25x25 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 12500,
+    "spec": {
+      "kind": "tee",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0060",
+    "name": "Муфта PPR 25 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 6000,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0061",
+    "name": "Угольник PPR 32 мм 45° PN25",
+    "unit": "pcs",
+    "priceKopecks": 10900,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 45,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0062",
+    "name": "Угольник PPR 32 мм 90° PN25",
+    "unit": "pcs",
+    "priceKopecks": 15400,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 90,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0063",
+    "name": "Тройник PPR 32x32x32 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 15300,
+    "spec": {
+      "kind": "tee",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        },
+        {
+          "value": 32,
+          "unit": "mm"
+        },
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0064",
+    "name": "Муфта PPR 32 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 7400,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0065",
+    "name": "Угольник PPR 40 мм 45° PN25",
+    "unit": "pcs",
+    "priceKopecks": 12500,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 45,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0066",
+    "name": "Угольник PPR 40 мм 90° PN25",
+    "unit": "pcs",
+    "priceKopecks": 17000,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 90,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0067",
+    "name": "Тройник PPR 40x40x40 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 18500,
+    "spec": {
+      "kind": "tee",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        },
+        {
+          "value": 40,
+          "unit": "mm"
+        },
+        {
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0068",
+    "name": "Муфта PPR 40 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 9000,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0069",
+    "name": "Угольник PPR 50 мм 45° PN25",
+    "unit": "pcs",
+    "priceKopecks": 14500,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 45,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0070",
+    "name": "Угольник PPR 50 мм 90° PN25",
+    "unit": "pcs",
+    "priceKopecks": 19000,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 90,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0071",
+    "name": "Тройник PPR 50x50x50 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 22500,
+    "spec": {
+      "kind": "tee",
+      "dimensions": [
+        {
+          "value": 50,
+          "unit": "mm"
+        },
+        {
+          "value": 50,
+          "unit": "mm"
+        },
+        {
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0072",
+    "name": "Муфта PPR 50 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 11000,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0073",
+    "name": "Угольник PPR 63 мм 45° PN25",
+    "unit": "pcs",
+    "priceKopecks": 17100,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 63,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 45,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0074",
+    "name": "Угольник PPR 63 мм 90° PN25",
+    "unit": "pcs",
+    "priceKopecks": 21600,
+    "spec": {
+      "kind": "elbow",
+      "dimensions": [
+        {
+          "value": 63,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "angle": 90,
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0075",
+    "name": "Тройник PPR 63x63x63 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 27700,
+    "spec": {
+      "kind": "tee",
+      "dimensions": [
+        {
+          "value": 63,
+          "unit": "mm"
+        },
+        {
+          "value": 63,
+          "unit": "mm"
+        },
+        {
+          "value": 63,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0076",
+    "name": "Муфта PPR 63 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 13600,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 63,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0077",
+    "name": "Муфта переходная PPR 25x20 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 9500,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0078",
+    "name": "Муфта переходная PPR 32x20 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 11600,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        },
+        {
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0079",
+    "name": "Муфта переходная PPR 32x25 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 12100,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        },
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0080",
+    "name": "Муфта переходная PPR 40x25 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 14500,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        },
+        {
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0081",
+    "name": "Муфта переходная PPR 40x32 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 15200,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "mm"
+        },
+        {
+          "value": 32,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0082",
+    "name": "Муфта переходная PPR 50x40 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 19000,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 50,
+          "unit": "mm"
+        },
+        {
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0083",
+    "name": "Муфта переходная PPR 63x50 мм PN25",
+    "unit": "pcs",
+    "priceKopecks": 23900,
+    "spec": {
+      "kind": "coupling",
+      "dimensions": [
+        {
+          "value": 63,
+          "unit": "mm"
+        },
+        {
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25
+    }
+  },
+  {
+    "id": "PL-0084",
+    "name": "Переходник PPR 20 мм x 1/2\" ВР-ВР PN25",
+    "unit": "pcs",
+    "priceKopecks": 21000,
+    "spec": {
+      "kind": "adapter",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        },
+        {
+          "value": 0.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0085",
+    "name": "Переходник PPR 20 мм x 1/2\" НР-ВР PN25",
+    "unit": "pcs",
+    "priceKopecks": 21000,
+    "spec": {
+      "kind": "adapter",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "mm"
+        },
+        {
+          "value": 0.5,
+          "unit": "inch"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0086",
+    "name": "Переходник PPR 25 мм x 3/4\" ВР-ВР PN25",
+    "unit": "pcs",
+    "priceKopecks": 24000,
+    "spec": {
+      "kind": "adapter",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "value": 0.75,
+          "unit": "inch"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0087",
+    "name": "Переходник PPR 25 мм x 3/4\" НР-ВР PN25",
+    "unit": "pcs",
+    "priceKopecks": 24000,
+    "spec": {
+      "kind": "adapter",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "value": 0.75,
+          "unit": "inch"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0088",
+    "name": "Переходник PPR 32 мм x 1\" ВР-ВР PN25",
+    "unit": "pcs",
+    "priceKopecks": 28200,
+    "spec": {
+      "kind": "adapter",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        },
+        {
+          "value": 1,
+          "unit": "inch"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0089",
+    "name": "Переходник PPR 32 мм x 1\" НР-ВР PN25",
+    "unit": "pcs",
+    "priceKopecks": 28200,
+    "spec": {
+      "kind": "adapter",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "mm"
+        },
+        {
+          "value": 1,
+          "unit": "inch"
+        }
+      ],
+      "material": "ppr",
+      "pressure": 25,
+      "ends": "MF"
+    }
+  },
+  {
+    "id": "PL-0090",
+    "name": "Радиатор стальной тип22 300x600 мм PN10",
+    "unit": "pcs",
+    "priceKopecks": 730000,
+    "spec": {
+      "kind": "radiator",
+      "dimensions": [
+        {
+          "value": 300,
+          "unit": "mm"
+        },
+        {
+          "value": 600,
+          "unit": "mm"
+        }
+      ],
+      "material": "steel",
+      "pressure": 10,
+      "series": "22"
+    }
+  },
+  {
+    "id": "PL-0091",
+    "name": "Радиатор стальной тип22 300x800 мм PN10",
+    "unit": "pcs",
+    "priceKopecks": 810000,
+    "spec": {
+      "kind": "radiator",
+      "dimensions": [
+        {
+          "value": 300,
+          "unit": "mm"
+        },
+        {
+          "value": 800,
+          "unit": "mm"
+        }
+      ],
+      "material": "steel",
+      "pressure": 10,
+      "series": "22"
+    }
+  },
+  {
+    "id": "PL-0092",
+    "name": "Радиатор стальной тип22 300x1000 мм PN10",
+    "unit": "pcs",
+    "priceKopecks": 890000,
+    "spec": {
+      "kind": "radiator",
+      "dimensions": [
+        {
+          "value": 300,
+          "unit": "mm"
+        },
+        {
+          "value": 1000,
+          "unit": "mm"
+        }
+      ],
+      "material": "steel",
+      "pressure": 10,
+      "series": "22"
+    }
+  },
+  {
+    "id": "PL-0093",
+    "name": "Радиатор стальной тип22 300x1200 мм PN10",
+    "unit": "pcs",
+    "priceKopecks": 970000,
+    "spec": {
+      "kind": "radiator",
+      "dimensions": [
+        {
+          "value": 300,
+          "unit": "mm"
+        },
+        {
+          "value": 1200,
+          "unit": "mm"
+        }
+      ],
+      "material": "steel",
+      "pressure": 10,
+      "series": "22"
+    }
+  },
+  {
+    "id": "PL-0094",
+    "name": "Радиатор стальной тип22 500x600 мм PN10",
+    "unit": "pcs",
+    "priceKopecks": 790000,
+    "spec": {
+      "kind": "radiator",
+      "dimensions": [
+        {
+          "value": 500,
+          "unit": "mm"
+        },
+        {
+          "value": 600,
+          "unit": "mm"
+        }
+      ],
+      "material": "steel",
+      "pressure": 10,
+      "series": "22"
+    }
+  },
+  {
+    "id": "PL-0095",
+    "name": "Радиатор стальной тип22 500x800 мм PN10",
+    "unit": "pcs",
+    "priceKopecks": 870000,
+    "spec": {
+      "kind": "radiator",
+      "dimensions": [
+        {
+          "value": 500,
+          "unit": "mm"
+        },
+        {
+          "value": 800,
+          "unit": "mm"
+        }
+      ],
+      "material": "steel",
+      "pressure": 10,
+      "series": "22"
+    }
+  },
+  {
+    "id": "PL-0096",
+    "name": "Радиатор стальной тип22 500x1000 мм PN10",
+    "unit": "pcs",
+    "priceKopecks": 950000,
+    "spec": {
+      "kind": "radiator",
+      "dimensions": [
+        {
+          "value": 500,
+          "unit": "mm"
+        },
+        {
+          "value": 1000,
+          "unit": "mm"
+        }
+      ],
+      "material": "steel",
+      "pressure": 10,
+      "series": "22"
+    }
+  },
+  {
+    "id": "PL-0097",
+    "name": "Радиатор стальной тип22 500x1200 мм PN10",
+    "unit": "pcs",
+    "priceKopecks": 1030000,
+    "spec": {
+      "kind": "radiator",
+      "dimensions": [
+        {
+          "value": 500,
+          "unit": "mm"
+        },
+        {
+          "value": 1200,
+          "unit": "mm"
+        }
+      ],
+      "material": "steel",
+      "pressure": 10,
+      "series": "22"
+    }
+  },
+  {
+    "id": "PL-0098",
+    "name": "Кран шаровой стальной DN15 ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 80000,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 15,
+          "unit": "dn"
+        }
+      ],
+      "material": "steel",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0099",
+    "name": "Кран шаровой стальной DN20 ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 90000,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 20,
+          "unit": "dn"
+        }
+      ],
+      "material": "steel",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0100",
+    "name": "Кран шаровой стальной DN25 ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 100000,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 25,
+          "unit": "dn"
+        }
+      ],
+      "material": "steel",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0101",
+    "name": "Кран шаровой стальной DN32 ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 114000,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 32,
+          "unit": "dn"
+        }
+      ],
+      "material": "steel",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  },
+  {
+    "id": "PL-0102",
+    "name": "Кран шаровой стальной DN40 ВР-ВР PN40",
+    "unit": "pcs",
+    "priceKopecks": 130000,
+    "spec": {
+      "kind": "ball_valve",
+      "dimensions": [
+        {
+          "value": 40,
+          "unit": "dn"
+        }
+      ],
+      "material": "steel",
+      "pressure": 40,
+      "ends": "FF"
+    }
+  }
+]
