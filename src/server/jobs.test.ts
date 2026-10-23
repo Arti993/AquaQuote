@@ -1,0 +1,15 @@
+import {expect,it} from "vitest";
+import {SqliteStore} from "./storage.ts";
+import {enqueue,processBatch} from "./jobs.ts";
+it("reuses idempotency keys and resumes committed batches",async()=>{
+ const store=new SqliteStore(":memory:");
+ const rows=Array.from({length:121},()=>({name:"Труба PPR 20 мм PN20",quantityMilli:1000,unit:"m" as const}));
+ await store.mutate("org",state=>{enqueue(state,"key","Large estimate",rows);enqueue(state,"key","Duplicate",rows);});
+ expect((await store.read("org")).jobs).toHaveLength(1);
+ await processBatch(store,"org");expect((await store.read("org")).jobs[0].processed).toBe(50);
+ await processBatch(store,"org");await processBatch(store,"org");
+ const state=await store.read("org");expect(state.jobs[0].status).toBe("done");
+ expect(state.quotes[0].lines).toHaveLength(121);
+ await processBatch(store,"org");expect((await store.read("org")).quotes).toHaveLength(1);
+ store.close();
+});
