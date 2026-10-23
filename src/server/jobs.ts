@@ -1,10 +1,10 @@
 import {randomUUID} from "node:crypto";
-import type {Store,Workspace} from "./storage.ts";
+import type {Store,Workspace,Job} from "./storage.ts";
 import type {EstimateRow} from "../domain/estimate.ts";
 import {createQuote} from "../domain/quote.ts";
 export function enqueue(state:Workspace,key:string,name:string,rows:EstimateRow[]){
  const old=state.jobs.find(job=>job.key===key);if(old)return old;
- const job={id:randomUUID(),key,name,rows,status:"pending" as const,processed:0,attempts:0,createdAt:new Date().toISOString(),catalog:structuredClone(state.catalog)};
+ const job:Job={id:randomUUID(),key,name,rows,status:"pending" as const,processed:0,attempts:0,createdAt:new Date().toISOString(),catalog:structuredClone(state.catalog)};
  state.jobs.push(job);state.jobs=state.jobs.slice(-20);return job;
 }
 export async function processBatch(store:Store,workspaceId:string,batchSize=50){
