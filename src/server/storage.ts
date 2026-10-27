@@ -8,6 +8,7 @@ import type { Quote } from "../domain/quote.ts";
 export interface CatalogVersion {id:string;createdAt:string;name:string;items:Product[]}
 export interface Job {id:string;key:string;name:string;rows:import("../domain/estimate.ts").EstimateRow[];status:"pending"|"running"|"done"|"failed";processed:number;attempts:number;quoteId?:string;error?:string;leaseUntil?:number;createdAt:string;catalog:CatalogVersion}
 export interface Workspace {
+ workerHeartbeat?:string;
  catalog:CatalogVersion;versions:CatalogVersion[];quotes:Quote[];jobs:Job[];
  usage:number[];events:Array<{id:string;kind:string;quoteId:string;at:string;deliveredAt?:string}>;
 }
