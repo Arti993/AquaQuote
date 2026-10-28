@@ -3,6 +3,7 @@ import {useCallback,useEffect,useRef,useState,type ChangeEvent} from "react";
 import Link from "next/link";
 import {Brand} from "../../shared/Brand";
 import {ru} from "../../shared/copy";
+import {en} from "../../shared/en";
 import type {Quote} from "../../domain/quote";
 import type {Product} from "../../domain/catalog";
 import type {EstimateRow} from "../../domain/estimate";
@@ -20,7 +21,11 @@ async function request<T>(url:string,options?:RequestInit):Promise<T>{
 }
 function json(value:unknown,method="POST"){return {method,headers:{"Content-Type":"application/json"},body:JSON.stringify(value)};}
 export function WorkspaceApp(){
- const t=ru;
+ const [locale,setLocale]=useState<"ru"|"en">("ru");
+ const t=locale==="en"?en:ru;
+ useEffect(()=>{try{if(localStorage.getItem("aquaquote.locale")==="en")setLocale("en");}catch{}},[]);
+ useEffect(()=>{document.documentElement.lang=locale;},[locale]);
+ function toggleLocale(){const next=locale==="ru"?"en":"ru";setLocale(next);try{localStorage.setItem("aquaquote.locale",next);}catch{}}
  const [tab,setTab]=useState<"new"|"history"|"catalog">("new");
  const [catalog,setCatalog]=useState<CatalogVersion>(),[versions,setVersions]=useState<Array<Omit<CatalogVersion,"items">&{count:number}>>([]);
  const [history,setHistory]=useState<Summary[]>([]),[text,setText]=useState(sample),[name,setName]=useState("Квартира — санузел");
@@ -113,7 +118,7 @@ export function WorkspaceApp(){
    <nav aria-label="Основная навигация">{(["new","history","catalog"] as const).map((value,index)=><button key={value} className={tab===value?"nav-item active":"nav-item"} onClick={()=>setTab(value)}><span aria-hidden="true">{["＋","▤","▦"][index]}</span>{[t.newQuote,t.history,t.catalog][index]}{value==="history"?<small>{history.length}</small>:null}</button>)}</nav>
    <div className="sidebar-bottom"><span>AQUAQUOTE / 2026</span><Link href="/">{t.home}</Link></div>
   </aside>
-  <div className="workspace-main"><header className="topbar"><span>{t.workspace}</span><div className="topbar-actions"><span className="demo-label">{t.demo}</span><button className="button small" onClick={()=>email?logout():setAccount(true)}>{email?t.logout:t.account}</button></div></header>
+  <div className="workspace-main"><header className="topbar"><span>{t.workspace}</span><div className="topbar-actions"><button className="text-button" aria-label="Switch language" onClick={toggleLocale}>{locale==="ru"?"EN":"RU"}</button><span className="demo-label">{t.demo}</span><button className="button small" onClick={()=>email?logout():setAccount(true)}>{email?t.logout:t.account}</button></div></header>
    <main className="workspace-content">
     <div className="page-heading"><div><p className="eyebrow">AQUAQUOTE / {tab==="catalog"?"CATALOG":tab==="history"?"PROPOSALS":"NEW PROPOSAL"}</p><h1>{tab==="new"?t.newQuote:tab==="history"?t.history:t.catalog}</h1></div><p className="muted">{catalog?.items.length??"—"} {t.equipment}</p></div>
     {error?<div className="error-banner" role="alert">{error}<button onClick={()=>setError("")} aria-label={t.close}>×</button></div>:null}
