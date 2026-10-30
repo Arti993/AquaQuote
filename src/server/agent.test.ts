@@ -1,12 +1,22 @@
-import {expect,it} from "vitest";
-import {CatalogSchema} from "../domain/catalog.ts";
+import { expect, it } from "vitest";
+import { CatalogSchema } from "../domain/catalog.ts";
 import data from "../../data/catalog.json";
-import {answerQuestion} from "./agent.ts";
-it("uses read-only tools without LLM credentials and returns source identifiers",async()=>{
- const key=process.env.LLM_API_KEY;delete process.env.LLM_API_KEY;
- try{
-  const result=await answerQuestion('Кран шаровой латунный 1/2" ВР-ВР PN40',CatalogSchema.parse(data));
-  expect(result.mode).toBe("local");expect(result.sources).toHaveLength(1);expect(result.answer).toContain("PL-");
-  expect((await answerQuestion("Итог сметы",CatalogSchema.parse(data))).answer).toContain("Сначала выберите");
- }finally{if(key)process.env.LLM_API_KEY=key;}
+import { answerQuestion } from "./agent.ts";
+it("uses read-only tools without LLM credentials and returns source identifiers", async () => {
+  const key = process.env.LLM_API_KEY;
+  delete process.env.LLM_API_KEY;
+  try {
+    const result = await answerQuestion(
+      'Кран шаровой латунный 1/2" ВР-ВР PN40',
+      CatalogSchema.parse(data),
+    );
+    expect(result.mode).toBe("local");
+    expect(result.sources).toHaveLength(1);
+    expect(result.answer).toContain("PL-");
+    expect(
+      (await answerQuestion("Итог сметы", CatalogSchema.parse(data))).answer,
+    ).toContain("Сначала выберите");
+  } finally {
+    if (key) process.env.LLM_API_KEY = key;
+  }
 });

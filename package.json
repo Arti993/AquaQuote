@@ -1,6 +1,6 @@
 {
   "name": "plumbing-proposal-service",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Plumbing estimates, compatibility checks and commercial proposals",
@@ -16,7 +16,10 @@
     "worker": "node --env-file-if-exists=.env.local scripts/worker.ts",
     "db:migrate": "node --env-file-if-exists=.env.local scripts/migrate.ts",
     "rag:index": "node --env-file-if-exists=.env.local scripts/index-catalog.ts",
-    "smoke": "node scripts/smoke.mjs"
+    "smoke": "node scripts/smoke.mjs",
+    "notify": "node --env-file-if-exists=.env.local scripts/notify.ts",
+    "monitor": "node --env-file-if-exists=.env.local scripts/monitor.mjs",
+    "setup": "node scripts/setup.mjs"
   },
   "dependencies": {
     "@langchain/core": "^0.3.0",

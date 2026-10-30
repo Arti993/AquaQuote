@@ -11,4 +11,7 @@ Persistent workspaces, protected APIs, catalogue versions and document import/ex
 ## 0.3.0 — 2026-10-23
 
 Background estimates, LangGraph assistant, pgvector search, MCP and responsive workspace.
+## 1.0.0 — 2026-10-30
+
+AquaQuote: plumbing proposals with explicit compatibility review, persistent workflows and verified local delivery.
 
