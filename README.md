@@ -1,6 +1,6 @@
-# AquaQuote — PlumbingProposalService
+# AquaQuote — КП по сантехническому оборудованию
 
-[![Checks](https://github.com/Arti993/PlumbingProposalService/actions/workflows/check.yml/badge.svg)](https://github.com/Arti993/PlumbingProposalService/actions/workflows/check.yml)
+[![Checks](https://github.com/Arti993/AquaQuote/actions/workflows/check.yml/badge.svg)](https://github.com/Arti993/AquaQuote/actions/workflows/check.yml)
 
 [English documentation](README.en.md)
 

@@ -1,6 +1,6 @@
 {
-  "name": "plumbing-proposal-service",
-  "version": "1.0.0",
+  "name": "aquaquote",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Plumbing estimates, compatibility checks and commercial proposals",
