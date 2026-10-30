@@ -74,7 +74,7 @@ export function getStore():Promise<Store> {
  if(!globalStore.aquaStore)globalStore.aquaStore=(async()=>{
   if(process.env.DATABASE_URL){const {Pool}=await import("pg");return new PostgresStore(new Pool({connectionString:process.env.DATABASE_URL,max:5,idleTimeoutMillis:10000,connectionTimeoutMillis:10000}));}
   if(process.env.NODE_ENV==="production" && !process.env.ALLOW_LOCAL_STORAGE)throw new Error("Configure DATABASE_URL or explicitly ALLOW_LOCAL_STORAGE for a persistent single-host installation");
-  return new SqliteStore(process.env.SQLITE_PATH);
+  return new SqliteStore(process.env.SQLITE_PATH || undefined);
  })();
  return globalStore.aquaStore;
 }

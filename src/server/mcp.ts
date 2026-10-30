@@ -21,7 +21,7 @@ export async function handleMcp(request:Request,store:Store,workspaceId:string){
   return text(job?{status:job.status,processed:job.processed,total:job.rows.length,quoteId:job.quoteId}:{error:"not_found"});
  });
  server.registerTool("proposal_export",{description:"Create a download link valid for five minutes for this workspace's proposal.",inputSchema:{quoteId:z.string().uuid()}},async({quoteId})=>{
-  const quote=(await store.read(workspaceId)).quotes.find(q=>q.id===quoteId);if(!quote)return text({error:"not_found"});
+  const quote=(await store.read(workspaceId)).quotes.find(q=>q.id===quoteId);if(!quote)return text({error:"not_found"});if(quote.processing)return text({error:"processing"});
   const token=sign({workspaceId,quoteId,exp:Date.now()+300000,nonce:randomUUID()});
   return text({path:"/api/download?token="+encodeURIComponent(token),expiresInSeconds:300});
  });

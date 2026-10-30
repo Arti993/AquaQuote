@@ -15,9 +15,9 @@ export async function processBatch(store:Store,workspaceId:string,batchSize=50){
   if(!quote){quote=createQuote(job.name,[],job.catalog.items,job.catalog.id);job.quoteId=quote.id;state.quotes.push(quote);state.quotes=state.quotes.slice(-100);}
   const rows=job.rows.slice(job.processed,job.processed+batchSize);
   const batch=createQuote(job.name,rows,job.catalog.items,job.catalog.id);
-  quote.lines.push(...batch.lines);job.processed+=rows.length;quote.updatedAt=new Date().toISOString();
+  quote.lines.push(...batch.lines);job.processed+=rows.length;quote.processing={processed:job.processed,total:job.rows.length};quote.updatedAt=new Date().toISOString();
   if(job.processed>=job.rows.length){
-   job.status="done";state.events.push({id:job.id,quoteId:quote.id,kind:"quote.created",at:quote.updatedAt});state.events=state.events.slice(-200);
+   job.status="done";delete quote.processing;state.events.push({id:job.id,quoteId:quote.id,kind:"quote.created",at:quote.updatedAt});state.events=state.events.slice(-200);
   }
   return true;
  });

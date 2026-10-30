@@ -15,7 +15,7 @@ export function api(handler:(ctx:Context)=>Promise<Response>){
    session=workspaceFromRequest(request);
    const response=await handler({id:session.id,store:await getStore(),request});
    response.headers.set("Cache-Control","no-store");
-   if(session.fresh)response.headers.append("Set-Cookie",sessionCookie(session.id));
+   if(session.fresh&&!response.headers.has("Set-Cookie"))response.headers.append("Set-Cookie",sessionCookie(session.id));
    return response;
   }catch(error){
    if(error instanceof ZodError)return Response.json({error:"Проверьте входные данные",details:error.issues.map(i=>i.path.join(".")+": "+i.message)},{status:400});

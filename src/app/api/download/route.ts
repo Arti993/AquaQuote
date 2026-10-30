@@ -7,5 +7,6 @@ export async function GET(request:Request){
  if(!token)return Response.json({error:"Ссылка истекла или недействительна"},{status:401});
  const quote=(await(await getStore()).read(token.workspaceId)).quotes.find(q=>q.id===token.quoteId);
  if(!quote)return Response.json({error:"КП не найдено"},{status:404});
+ if(quote.processing)return Response.json({error:"КП ещё обрабатывается"},{status:409});
  return new Response(new Uint8Array(await quoteDocx(quote)),{headers:{"Content-Type":"application/vnd.openxmlformats-officedocument.wordprocessingml.document","Content-Disposition":'attachment; filename="proposal.docx"',"Cache-Control":"no-store","Referrer-Policy":"no-referrer"}});
 }
