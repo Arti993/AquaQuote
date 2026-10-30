@@ -11,4 +11,3 @@ Persistent workspaces, protected APIs, catalogue versions and document import/ex
 ## 0.3.0 — 2026-10-23
 
 Background estimates, LangGraph assistant, pgvector search, MCP and responsive workspace.
-

@@ -22,11 +22,11 @@
 
 Нужны Node.js 24+ и npm.
 
-~~~sh
+```sh
 npm ci
 npm run setup
 npm run dev
-~~~
+```
 
 Откройте http://127.0.0.1:3000/app и нажмите «Рассчитать КП»: пример сметы уже заполнен.
 Режим разработки запускает веб-сервер и отдельный обработчик очереди.
@@ -49,13 +49,13 @@ SQLite создаётся в .data/; внешние аккаунты и API-кл
 
 ## Проверки
 
-~~~sh
+```sh
 npm run typecheck
 npm test
 npm run eval
 npm run build
 npm run smoke
-~~~
+```
 
 Для smoke-проверки приложение и worker должны быть запущены. Другой порт:
 TEST_BASE_URL=http://127.0.0.1:3037 npm run smoke.
@@ -67,10 +67,10 @@ CI не обращается к LLM, платной инфраструктуре
 В .env.local задайте DATABASE_URL для приложения и MIGRATION_DATABASE_URL для
 миграций. Для Neon приложение использует pooled URL, миграции — direct URL.
 
-~~~sh
+```sh
 npm run db:migrate
 npm run rag:index -- WORKSPACE_ID
-~~~
+```
 
 Второй шаг опционален: он создаёт расширение pgvector/индекс и вызывает embedding API.
 Предварительно задайте EMBEDDING_API_KEY и, при необходимости, EMBEDDING_BASE_URL.
