@@ -35,6 +35,7 @@ export function WorkspaceApp(){
  const [account,setAccount]=useState(false),[email,setEmail]=useState(""),[discount,setDiscount]=useState("0"),[tax,setTax]=useState("0");
  const mounted=useRef(true);
  const refresh=useCallback(async()=>{
+  await request("/api/session");
   const [inventory,proposals]=await Promise.all([
    request<{catalog:CatalogVersion;versions:Array<Omit<CatalogVersion,"items">&{count:number}>}>("/api/catalog"),
    request<{quotes:Summary[]}>("/api/quotes"),
@@ -131,14 +132,14 @@ export function WorkspaceApp(){
      </section>
      {quote&&sums?<section className="result-card"><div className="section-heading"><div><p className="eyebrow">{t.result}</p><h2>{quote.name}</h2><p className="muted">{t.revision+": "+quote.catalogVersion}</p></div><span className={sums.unresolved?"badge warning":"badge success"}>{sums.unresolved?sums.unresolved+" "+t.unresolved:t.allResolved}</span></div>
       <div className="table-scroll"><table className="quote-table"><thead><tr><th>{t.position}</th><th>{t.quantity}</th><th>{t.price}</th><th>{t.amount}</th></tr></thead><tbody>{quote.lines.map((line,index)=>{
-       const candidates=(line as typeof line&{candidates?:Product[]}).candidates??(catalog?.id===quote.catalogVersion?catalog.items.filter(item=>line.candidateIds.includes(item.id)):[]);
+       const candidates=line.candidates;
        return <tr key={line.id}><td><div className="line-title"><span className="row-index">{index+1}</span><strong>{line.name}</strong></div><span className={line.product?"badge success":"badge warning"}>{t[line.status]}</span>{!line.product?<p className="line-reason">{line.reason}</p>:<small className="product-code">{line.product.id}</small>}
         {!line.product&&candidates.length?<ReviewChoice t={t} candidates={candidates} disabled={busy} onConfirm={productId=>patch({lineId:line.id,productId})}/>:null}</td>
         <td className="number">{line.quantityMilli/1000} {line.unit==="m"?"м":"шт"}</td><td className="number">{line.product?money(line.product.priceKopecks):"—"}</td><td className="number amount">{line.totalKopecks!==undefined?money(line.totalKopecks):"—"}</td></tr>;
       })}</tbody></table></div>
       <div className="quote-footer"><div className="quote-adjustments"><label>{t.discount}<input aria-label={t.discount} type="number" min="0" max="100" step="0.01" value={discount} onChange={event=>setDiscount(event.target.value)}/></label><label>{t.tax}<input aria-label={t.tax} type="number" min="0" max="100" step="0.01" value={tax} onChange={event=>setTax(event.target.value)}/></label><button className="button small" disabled={busy} onClick={()=>patch({discountBps:Math.round(Number(discount)*100),vatBps:Math.round(Number(tax)*100)})}>{t.save}</button></div>
        <div className="total-block"><span>{t.total}</span><strong>{money(sums.total)}</strong>{sums.unresolved?<small>{sums.unresolved+" "+t.unresolved}</small>:null}</div></div>
-      <div className="export-actions"><a className="button primary" href={"/api/quotes/"+quote.id+"/export?format=docx"}>{t.exportDocx}</a><a className="button" href={"/api/quotes/"+quote.id+"/export?format=csv"}>{t.exportCsv}</a></div>
+      {quote.processing?<p role="status">{t.job+": "+quote.processing.processed+"/"+quote.processing.total}</p>:<div className="export-actions"><a className="button primary" href={"/api/quotes/"+quote.id+"/export?format=docx"}>{t.exportDocx}</a><a className="button" href={"/api/quotes/"+quote.id+"/export?format=csv"}>{t.exportCsv}</a></div>}
      </section>:<section className="empty-result"><span aria-hidden="true">▤</span><h2>{t.emptyResult}</h2><p>{t.emptyHint}</p></section>}
      <section className="assistant-card"><div><p className="eyebrow">ASSISTANT</p><h2>{t.assistant}</h2></div><form onSubmit={event=>{event.preventDefault();ask();}} className="chat-input"><input aria-label={t.question} placeholder={t.question} value={question} onChange={event=>setQuestion(event.target.value)} maxLength={2000}/><button className="button" disabled={chatBusy||!question.trim()}>{chatBusy?t.loading:t.ask}</button></form>{answer?<div className="chat-answer" aria-live="polite"><p>{answer}</p>{sources.length?<small>{t.source+": "+sources.join(", ")}</small>:null}</div>:null}</section>
     </>:null}

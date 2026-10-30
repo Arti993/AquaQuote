@@ -13,8 +13,7 @@ export const PATCH=api(async({id,store,request})=>{
  const quote=await store.mutate(id,state=>{
   const quote=state.quotes.find(q=>q.id===quoteId(request));if(!quote)throw new HttpError(404,"КП не найдено");
   if(body.lineId){
-   const version=[state.catalog,...state.versions].find(v=>v.id===quote.catalogVersion);
-   const product=version?.items.find(p=>p.id===body.productId);
+   const product=quote.lines.find(line=>line.id===body.lineId)?.candidates.find(p=>p.id===body.productId);
    if(!product)throw new HttpError(409,"Версия каталога недоступна для подтверждения. Создайте новое КП.");
    try{confirmLine(quote,body.lineId,product);}catch(error){throw new HttpError(400,(error as Error).message);}
   }

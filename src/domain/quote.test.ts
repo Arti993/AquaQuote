@@ -19,3 +19,11 @@ it("snapshots prices and refuses an incompatible manual substitution",()=>{
  expect(quote.lines[0].product!.priceKopecks).toBe(oldPrice);
  expect(()=>confirmLine(quote,quote.lines[0].id,catalog.find(item=>item.spec.kind==="radiator")!)).toThrow();
 });
+
+it("confirms from the saved candidate snapshot even after the supplier price changes",()=>{
+ const quote=createQuote("Объект",parseText('Кран шаровой латунный 1/2" PN40;1;шт'),catalog,"demo");
+ const saved=quote.lines[0].candidates[0];
+ const changed={...saved,priceKopecks:999999};
+ confirmLine(quote,quote.lines[0].id,changed);
+ expect(quote.lines[0].product!.priceKopecks).toBe(saved.priceKopecks);
+});
