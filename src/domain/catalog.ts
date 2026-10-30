@@ -1,9 +1,29 @@
 import { z } from "zod";
-export const KINDS = ["pipe_ppr", "pipe_pex", "ball_valve", "check_valve", "mesh_filter", "elbow", "tee", "coupling", "adapter", "radiator", "mixer", "pump"] as const;
-export type Kind = typeof KINDS[number];
+export const KINDS = [
+  "pipe_ppr",
+  "pipe_pex",
+  "ball_valve",
+  "check_valve",
+  "mesh_filter",
+  "elbow",
+  "tee",
+  "coupling",
+  "adapter",
+  "radiator",
+  "mixer",
+  "pump",
+] as const;
+export type Kind = (typeof KINDS)[number];
 export const SpecSchema = z.object({
   kind: z.enum(KINDS).optional(),
-  dimensions: z.array(z.object({ value: z.number().positive(), unit: z.enum(["mm", "inch", "dn"]) })).max(4),
+  dimensions: z
+    .array(
+      z.object({
+        value: z.number().positive(),
+        unit: z.enum(["mm", "inch", "dn"]),
+      }),
+    )
+    .max(4),
   material: z.enum(["ppr", "pex", "brass", "steel", "stainless"]).optional(),
   pressure: z.number().positive().max(1000).optional(),
   angle: z.number().positive().max(180).optional(),
@@ -19,13 +39,28 @@ export const ProductSchema = z.object({
   spec: SpecSchema,
 });
 export type Product = z.infer<typeof ProductSchema>;
-export const CatalogSchema = z.array(ProductSchema).min(1).max(5000).superRefine((items, ctx) => {
-  if (new Set(items.map(item => item.id)).size !== items.length)
-    ctx.addIssue({ code: "custom", message: "Duplicate product identifiers" });
-});
+export const CatalogSchema = z
+  .array(ProductSchema)
+  .min(1)
+  .max(5000)
+  .superRefine((items, ctx) => {
+    if (new Set(items.map((item) => item.id)).size !== items.length)
+      ctx.addIssue({
+        code: "custom",
+        message: "Duplicate product identifiers",
+      });
+  });
 export const KIND_LABELS: Record<Kind, string> = {
-  pipe_ppr: "Трубы PPR", pipe_pex: "Трубы PEX", ball_valve: "Шаровые краны",
-  check_valve: "Обратные клапаны", mesh_filter: "Фильтры", elbow: "Угольники",
-  tee: "Тройники", coupling: "Муфты", adapter: "Переходники",
-  radiator: "Радиаторы", mixer: "Смесители", pump: "Насосы",
+  pipe_ppr: "Трубы PPR",
+  pipe_pex: "Трубы PEX",
+  ball_valve: "Шаровые краны",
+  check_valve: "Обратные клапаны",
+  mesh_filter: "Фильтры",
+  elbow: "Угольники",
+  tee: "Тройники",
+  coupling: "Муфты",
+  adapter: "Переходники",
+  radiator: "Радиаторы",
+  mixer: "Смесители",
+  pump: "Насосы",
 };

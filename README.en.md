@@ -13,11 +13,11 @@ The 102-product catalogue contains illustrative prices, not supplier offers.
 
 Node.js 24+ is required.
 
-~~~sh
+```sh
 npm ci
 npm run setup
 npm run dev
-~~~
+```
 
 Open http://127.0.0.1:3000/app. Development mode starts the web app and a background
 worker. SQLite persists workspaces under .data/. No cloud account is required.
@@ -40,13 +40,13 @@ retain their original language.
 
 ## Validate
 
-~~~sh
+```sh
 npm run typecheck
 npm test
 npm run eval
 npm run build
 npm run smoke
-~~~
+```
 
 The smoke script requires a running local app and worker and creates its own data.
 Set TEST_BASE_URL to use another localhost port.
@@ -57,9 +57,9 @@ Copy the relevant settings from .env.example to .env.local.
 Use DATABASE_URL for application traffic and a direct MIGRATION_DATABASE_URL for
 npm run db:migrate. Vector indexing is explicit:
 
-~~~sh
+```sh
 npm run rag:index -- WORKSPACE_ID
-~~~
+```
 
 This command enables pgvector and makes paid embedding API calls. It requires a
 1024-dimensional embedding model. Reindex after changing catalogue versions.
