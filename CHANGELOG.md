@@ -15,3 +15,7 @@ Background estimates, LangGraph assistant, pgvector search, MCP and responsive w
 
 AquaQuote: plumbing proposals with explicit compatibility review, persistent workflows and verified local delivery.
 
+## 1.0.1 — 2026-10-30
+
+Rename repository identity to AquaQuote and update documentation links.
+
